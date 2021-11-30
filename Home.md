@@ -1,4 +1,4 @@
-Add the external API key in appsettings.json or user secrets like below: 
+Add the external API key in appsettings or user secrets like this: 
 {
   "External": {
     "Key": "<your key here>"
